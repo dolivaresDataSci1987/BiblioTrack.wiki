@@ -66,25 +66,29 @@ PDF: Export a well-formatted catalog of your library or your wishlist using jsPD
 LocalStorage: Data is saved automatically in your browser and tied to the file path and browser profile.
 Local Folder Sync: If you connect a local folder, the app writes the data into JSON files stored in that folder. This method is recommended for persistence and portability.
 
-**How the App Works Internally**
+**How the App Works Internally**:
+
 When you add or edit a book, the entry is stored in memory and immediately saved in localStorage.
 If a folder is connected, the JSON files are updated automatically with a small delay to avoid excessive writes.
 All views (library table, wishlist, reading club) are rendered dynamically from the current data.
 Export options (CSV, PDF) generate files directly in your browser without sending information over the internet.
 The error overlay system displays any technical issues and allows you to reload or hide the error message.
 
-**Privacy and Security**
+**Privacy and Security**:
+
 The app never sends data to external servers.
 All operations happen locally in your browser.
 The only case where internet access is used is when you enable cover images, which loads images from the provided URLs.
 
-**Tips and Troubleshooting**
+**Tips and Troubleshooting**:
+
 If the app shows an empty library, check if you opened the correct index.html. Each file path has its own localStorage in the browser.
 If you moved the file or renamed it, localStorage will appear empty. To avoid this, always use a local folder with JSON synchronization.
 If the app cannot write to JSON files, check that you granted permission when selecting the folder.
 
 Recommended browsers are Chrome or Edge, updated to the latest version.
 
-**Author and License**
+**Author and License**:
+
 BiblioTrack was created by David Olivares.
 The project is distributed under the MIT License.
