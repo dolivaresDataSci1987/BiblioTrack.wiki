@@ -1,5 +1,5 @@
-**# BiblioTrack – User Manual**
-**# Created by David Olivares**
+**BiblioTrack – User Manual**
+**Created by David Olivares**
 
 **Introduction**
 BiblioTrack is a single-page application designed to help you organize and manage your personal library. It works fully offline, directly in your browser, without requiring external servers or internet connection. You can use it either with the browser’s built-in storage (localStorage) or by connecting a local folder, where the app will automatically create and update JSON files.
